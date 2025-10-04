@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "首页",
+    "contact": "联系我们",
+    "login": "管理员登录",
+    "register": "注册",
+    "dashboard": "仪表盘",
+    "findMyBooking": "查找我的预订"
+  },
+  "SiteFooter": {
+    "description": "您完美的家外之家。发现并预订独特的住宿，为您的下一次旅行。",
+    "quickLinks": "快速链接",
+    "legal": "法律",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "connectWithUs": "与我们联系",
+    "copyright": "© {{year}} Gift Inn. 版权所有。"
+  },
+  "DashboardNav": {
+    "dashboard": "仪表盘",
+    "houses": "旅馆",
+    "bookings": "预订",
+    "users": "用户",
+    "statistics": "统计",
+    "messages": "消息",
+    "notifications": "通知",
+    "profile": "个人资料",
+    "settings": "设置"
+  },
+  "UserButton": {
+    "myAccount": "我的账户",
+    "profile": "个人资料",
+    "adminSettings": "管理员设置",
+    "logout": "登出"
+  },
+  "BookingsPage": {
+    "adminTitle": "所有预订",
+    "userTitle": "我的预订",
+    "adminDescription": "查看和管理所有预订。",
+    "userDescription": "查看您过去和未来的住宿。"
+  },
+  "HousesPage": {
+    "title": "旅馆管理",
+    "description": "添加、编辑和管理您的旅馆。"
+  },
+  "MessagesPage": {
+    "title": "联系消息",
+    "description": "查看和管理从联系表单发送的消息。"
+  },
+  "NotificationsPage": {
+    "sendTitle": "发送通知",
+    "sendDescription": "向所有用户的仪表盘广播消息。",
+    "recentTitle": "最近的通知",
+    "recentDescription": "最近发送的5条消息的日志。"
+  },
+  "ProfilePage": {
+    "title": "我的个人资料",
+    "description": "更新您的个人信息和个人资料图片。"
+  },
+  "SettingsPage": {
+    "title": "管理员设置",
+    "description": "管理整个应用程序的设置和配置。"
+  },
+  "StatisticsPage": {
+    "title": "预订统计",
+    "description": "过去7天预订活动的概览。"
+  },
+  "UsersPage": {
+    "title": "用户管理",
+    "description": "查看和管理所有注册用户。"
+  },
+  "WalletPage": {
+    "adminTitle": "我的钱包",
+    "userTitle": "我的钱包",
+    "adminDescription": "您的收入和财务活动概览。",
+    "userDescription": "您的支出和预订历史概览。",
+    "totalEarnings": "总收入",
+    "totalSpending": "总支出",
+    "earningsChartTitle": "每日收入",
+    "spendingChartTitle": "每日支出",
+    "earningsChartDescription": "过去7天内已确认预订的收入摘要。",
+    "spendingChartDescription": "过去7天内预订支出的摘要。",
+    "earningsLabel": "收入 ($)",
+    "spendingLabel": "支出 ($)"
+  },
+  "MyBookingPage": {
+    "title": "查找我的预订",
+    "description": "输入您预订时使用的详细信息以查找您的预订。",
+    "nameLabel": "全名",
+    "phoneLabel": "电话号码"
+  }
+}

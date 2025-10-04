@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Startseite",
+    "contact": "Kontakt",
+    "login": "Admin-Anmeldung",
+    "register": "Registrieren",
+    "dashboard": "Dashboard",
+    "findMyBooking": "Meine Buchung finden"
+  },
+  "SiteFooter": {
+    "description": "Ihr perfektes Zuhause fern von Zuhause. Entdecken und buchen Sie einzigartige Aufenthalte für Ihren nächsten Ausflug.",
+    "quickLinks": "Schnell-Links",
+    "legal": "Rechtliches",
+    "privacyPolicy": "Datenschutzrichtlinie",
+    "termsOfService": "Nutzungsbedingungen",
+    "connectWithUs": "Verbinden Sie sich mit uns",
+    "copyright": "© {{year}} Gift Inn. Alle Rechte vorbehalten."
+  },
+  "DashboardNav": {
+    "dashboard": "Dashboard",
+    "houses": "Gästehäuser",
+    "bookings": "Buchungen",
+    "users": "Benutzer",
+    "statistics": "Statistiken",
+    "messages": "Nachrichten",
+    "notifications": "Benachrichtigungen",
+    "profile": "Profil",
+    "settings": "Einstellungen"
+  },
+  "UserButton": {
+    "myAccount": "Mein Konto",
+    "profile": "Profil",
+    "adminSettings": "Admin-Einstellungen",
+    "logout": "Abmelden"
+  },
+  "BookingsPage": {
+    "adminTitle": "Alle Buchungen",
+    "userTitle": "Meine Buchungen",
+    "adminDescription": "Alle Buchungen anzeigen und verwalten.",
+    "userDescription": "Überprüfen Sie Ihre vergangenen und bevorstehenden Aufenthalte."
+  },
+  "HousesPage": {
+    "title": "Gästehausverwaltung",
+    "description": "Fügen Sie Ihre Gästehäuser hinzu, bearbeiten und verwalten Sie sie."
+  },
+  "MessagesPage": {
+    "title": "Kontakt-Nachrichten",
+    "description": "Über das Kontaktformular gesendete Nachrichten anzeigen und verwalten."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Benachrichtigung senden",
+    "sendDescription": "Senden Sie eine Nachricht an die Dashboards aller Benutzer.",
+    "recentTitle": "Letzte Benachrichtigungen",
+    "recentDescription": "Ein Protokoll der letzten 5 gesendeten Nachrichten."
+  },
+  "ProfilePage": {
+    "title": "Mein Profil",
+    "description": "Aktualisieren Sie Ihre persönlichen Informationen und Ihr Profilbild."
+  },
+  "SettingsPage": {
+    "title": "Admin-Einstellungen",
+    "description": "Verwalten Sie anwendungsweite Einstellungen und Konfigurationen."
+  },
+  "StatisticsPage": {
+    "title": "Buchungsstatistiken",
+    "description": "Ein Überblick über die Buchungsaktivitäten der letzten 7 Tage."
+  },
+  "UsersPage": {
+    "title": "Benutzerverwaltung",
+    "description": "Alle registrierten Benutzer anzeigen und verwalten."
+  },
+  "WalletPage": {
+    "adminTitle": "Meine Brieftasche",
+    "userTitle": "Meine Brieftasche",
+    "adminDescription": "Ein Überblick über Ihre Einnahmen und finanziellen Aktivitäten.",
+    "userDescription": "Ein Überblick über Ihre Ausgaben und Buchungshistorie.",
+    "totalEarnings": "Gesamteinnahmen",
+    "totalSpending": "Gesamtausgaben",
+    "earningsChartTitle": "Tägliche Einnahmen",
+    "spendingChartTitle": "Tägliche Ausgaben",
+    "earningsChartDescription": "Eine Zusammenfassung der Einnahmen aus bestätigten Buchungen der letzten 7 Tage.",
+    "spendingChartDescription": "Eine Zusammenfassung der Ausgaben für Buchungen der letzten 7 Tage.",
+    "earningsLabel": "Einnahmen ($)",
+    "spendingLabel": "Ausgaben ($)"
+  },
+  "MyBookingPage": {
+    "title": "Meine Buchung finden",
+    "description": "Geben Sie die Daten ein, die Sie bei der Buchung verwendet haben, um Ihre Reservierung zu finden.",
+    "nameLabel": "Vollständiger Name",
+    "phoneLabel": "Telefonnummer"
+  }
+}

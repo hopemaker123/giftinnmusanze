@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Início",
+    "contact": "Contato",
+    "login": "Login de administrador",
+    "register": "Registrar",
+    "dashboard": "Painel",
+    "findMyBooking": "Encontrar minha reserva"
+  },
+  "SiteFooter": {
+    "description": "Sua casa perfeita longe de casa. Descubra e reserve estadias únicas para sua próxima escapada.",
+    "quickLinks": "Links Rápidos",
+    "legal": "Legal",
+    "privacyPolicy": "Política de Privacidade",
+    "termsOfService": "Termos de Serviço",
+    "connectWithUs": "Conecte-se Conosco",
+    "copyright": "© {{year}} Gift Inn. Todos os direitos reservados."
+  },
+  "DashboardNav": {
+    "dashboard": "Painel",
+    "houses": "Pousadas",
+    "bookings": "Reservas",
+    "users": "Usuários",
+    "statistics": "Estatísticas",
+    "messages": "Mensagens",
+    "notifications": "Notificações",
+    "profile": "Perfil",
+    "settings": "Configurações"
+  },
+  "UserButton": {
+    "myAccount": "Minha Conta",
+    "profile": "Perfil",
+    "adminSettings": "Configurações de Administrador",
+    "logout": "Sair"
+  },
+  "BookingsPage": {
+    "adminTitle": "Todas as Reservas",
+    "userTitle": "Minhas Reservas",
+    "adminDescription": "Ver e gerenciar todas as reservas.",
+    "userDescription": "Revise suas estadias passadas e futuras."
+  },
+  "HousesPage": {
+    "title": "Gerenciamento de Pousadas",
+    "description": "Adicione, edite e gerencie suas pousadas."
+  },
+  "MessagesPage": {
+    "title": "Mensagens de Contato",
+    "description": "Ver e gerenciar mensagens enviadas pelo formulário de contato."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Enviar Notificação",
+    "sendDescription": "Transmitir uma mensagem para os painéis de todos os usuários.",
+    "recentTitle": "Notificações Recentes",
+    "recentDescription": "Um registro das últimas 5 mensagens enviadas."
+  },
+  "ProfilePage": {
+    "title": "Meu Perfil",
+    "description": "Atualize suas informações pessoais e foto de perfil."
+  },
+  "SettingsPage": {
+    "title": "Configurações de Administrador",
+    "description": "Gerenciar configurações e configurações de todo o aplicativo."
+  },
+  "StatisticsPage": {
+    "title": "Estatísticas de Reserva",
+    "description": "Uma visão geral da atividade de reserva nos últimos 7 dias."
+  },
+  "UsersPage": {
+    "title": "Gerenciamento de Usuários",
+    "description": "Ver e gerenciar todos os usuários registrados."
+  },
+  "WalletPage": {
+    "adminTitle": "Minha Carteira",
+    "userTitle": "Minha Carteira",
+    "adminDescription": "Uma visão geral de seus ganhos e atividade financeira.",
+    "userDescription": "Uma visão geral de seus gastos e histórico de reservas.",
+    "totalEarnings": "Ganhos Totais",
+    "totalSpending": "Gastos Totais",
+    "earningsChartTitle": "Ganhos Diários",
+    "spendingChartTitle": "Gastos Diários",
+    "earningsChartDescription": "Um resumo dos ganhos de reservas confirmadas nos últimos 7 dias.",
+    "spendingChartDescription": "Um resumo dos gastos com reservas nos últimos 7 dias.",
+    "earningsLabel": "Ganhos ($)",
+    "spendingLabel": "Gastos ($)"
+  },
+  "MyBookingPage": {
+    "title": "Encontrar minha reserva",
+    "description": "Insira os dados que você usou para reservar para encontrar sua reserva.",
+    "nameLabel": "Nome completo",
+    "phoneLabel": "Número de telefone"
+  }
+}

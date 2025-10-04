@@ -1,0 +1,76 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check for admin role
+    function isAdmin() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Users collection
+    match /users/{userId} {
+      // Admins can manage any user
+      allow read, write: if isAdmin();
+      // Users can read and update their own profile
+      allow read, update: if request.auth.uid == userId;
+      // Anyone can create a user document (on registration)
+      allow create: if request.auth.uid == userId;
+    }
+
+    // Houses collection
+    match /houses/{houseId} {
+      // Admins can manage all houses
+      allow write: if isAdmin();
+      // Anyone can read published houses
+      allow read: if resource.data.status == 'Published';
+    }
+    
+    // Categories collection
+    match /categories/{categoryId} {
+       // Admins can manage all categories
+      allow write: if isAdmin();
+      // Anyone can read categories
+      allow read: if true;
+    }
+
+    // Bookings collection
+    match /bookings/{bookingId} {
+      // Admins can manage all bookings
+      allow read, write: if isAdmin();
+      // Any user (even unauthenticated) can create a booking request
+      allow create: if true;
+      // Authenticated users can read their own bookings
+      allow read: if request.auth.uid == resource.data.userId;
+    }
+
+    // Contacts collection (for contact form messages)
+    match /contacts/{contactId} {
+      // Anyone can create a message
+      allow create: if true;
+      // Admins can read/write messages
+      allow read, write: if isAdmin();
+    }
+    
+    // Notifications collection
+    match /notifications/{notificationId} {
+      // Admins can create notifications
+      allow create: if isAdmin();
+      // Any authenticated user can read notifications
+      allow read: if request.auth != null;
+    }
+
+    // Settings collection
+    match /settings/{settingId} {
+      // Admins can manage settings
+      allow read, write: if isAdmin();
+    }
+    
+    // Mail collection (for Trigger Email extension)
+    match /mail/{documentId} {
+        // Allow users to create new emails, but not read them.
+        allow create: if request.auth != null;
+        allow read, update, delete: if false;
+    }
+  }
+}

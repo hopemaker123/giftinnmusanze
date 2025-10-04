@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Home",
+    "contact": "Contact",
+    "login": "Admin Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "findMyBooking": "Find My Booking"
+  },
+  "SiteFooter": {
+    "description": "Your perfect guesthouse away from home. Discover and book unique stays for your next getaway.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "connectWithUs": "Connect With Us",
+    "copyright": "© {{year}} Gift Inn. All Rights Reserved."
+  },
+  "DashboardNav": {
+    "dashboard": "Dashboard",
+    "houses": "Guesthouses",
+    "bookings": "Bookings",
+    "users": "Users",
+    "statistics": "Statistics",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "UserButton": {
+    "myAccount": "My Account",
+    "profile": "Profile",
+    "adminSettings": "Admin Settings",
+    "logout": "Logout"
+  },
+  "BookingsPage": {
+    "adminTitle": "All Bookings",
+    "userTitle": "My Bookings",
+    "adminDescription": "View and manage all bookings.",
+    "userDescription": "Review your past and upcoming stays."
+  },
+  "HousesPage": {
+    "title": "Guesthouse Management",
+    "description": "Add, edit, and manage your guesthouses."
+  },
+  "MessagesPage": {
+    "title": "Contact Messages",
+    "description": "View and manage messages sent from the contact form."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Send Notification",
+    "sendDescription": "Broadcast a message to all users' dashboards.",
+    "recentTitle": "Recent Notifications",
+    "recentDescription": "A log of the last 5 messages sent."
+  },
+  "ProfilePage": {
+    "title": "My Profile",
+    "description": "Update your personal information and profile picture."
+  },
+  "SettingsPage": {
+    "title": "Admin Settings",
+    "description": "Manage application-wide settings and configurations."
+  },
+  "StatisticsPage": {
+    "title": "Booking Statistics",
+    "description": "An overview of booking activity over the last 7 days."
+  },
+  "UsersPage": {
+    "title": "User Management",
+    "description": "View and manage all registered users."
+  },
+  "WalletPage": {
+    "adminTitle": "My Wallet",
+    "userTitle": "My Wallet",
+    "adminDescription": "An overview of your earnings and financial activity.",
+    "userDescription": "An overview of your spending and booking history.",
+    "totalEarnings": "Total Earnings",
+    "totalSpending": "Total Spending",
+    "earningsChartTitle": "Daily Earnings",
+    "spendingChartTitle": "Daily Spending",
+    "earningsChartDescription": "A summary of earnings from confirmed bookings over the last 7 days.",
+    "spendingChartDescription": "A summary of spending on bookings over the last 7 days.",
+    "earningsLabel": "Earnings ($)",
+    "spendingLabel": "Spending ($)"
+  },
+  "MyBookingPage": {
+    "title": "Find My Booking",
+    "description": "Enter the details you used to book to find your reservation.",
+    "nameLabel": "Full Name",
+    "phoneLabel": "Phone Number"
+  }
+}

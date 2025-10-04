@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Nyumbani",
+    "contact": "Wasiliana",
+    "login": "Ingia kama msimamizi",
+    "register": "Jisajili",
+    "dashboard": "Dashibodi",
+    "findMyBooking": "Tafuta Uhifadhi Wangu"
+  },
+  "SiteFooter": {
+    "description": "Nyumba yako kamilifu mbali na nyumbani. Gundua na uhifadhi makazi ya kipekee kwa mapumziko yako yajayo.",
+    "quickLinks": "Viungo vya haraka",
+    "legal": "Kisheria",
+    "privacyPolicy": "Sera ya Faragha",
+    "termsOfService": "Masharti ya Huduma",
+    "connectWithUs": "Ungana nasi",
+    "copyright": "© {{year}} Gift Inn. Haki zote zimehifadhiwa."
+  },
+  "DashboardNav": {
+    "dashboard": "Dashibodi",
+    "houses": "Nyumba za wageni",
+    "bookings": "Uhifadhi",
+    "users": "Watumiaji",
+    "statistics": "Takwimu",
+    "messages": "Ujumbe",
+    "notifications": "Arifa",
+    "profile": "Wasifu",
+    "settings": "Mipangilio"
+  },
+  "UserButton": {
+    "myAccount": "Akaunti yangu",
+    "profile": "Wasifu",
+    "adminSettings": "Mipangilio ya Msimamizi",
+    "logout": "Ondoka"
+  },
+  "BookingsPage": {
+    "adminTitle": "Uhifadhi Wote",
+    "userTitle": "Uhifadhi Wangu",
+    "adminDescription": "Tazama na udhibiti uhifadhi wote.",
+    "userDescription": "Pitia makazi yako ya zamani na yajayo."
+  },
+  "HousesPage": {
+    "title": "Usimamizi wa Nyumba za Wageni",
+    "description": "Ongeza, hariri, na udhibiti nyumba zako za wageni."
+  },
+  "MessagesPage": {
+    "title": "Ujumbe wa Mawasiliano",
+    "description": "Tazama na udhibiti ujumbe uliotumwa kutoka kwa fomu ya mawasiliano."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Tuma Arifa",
+    "sendDescription": "Tangaza ujumbe kwa dashibodi zote za watumiaji.",
+    "recentTitle": "Arifa za Hivi Karibuni",
+    "recentDescription": "Kumbukumbu ya jumbe 5 za mwisho zilizotumwa."
+  },
+  "ProfilePage": {
+    "title": "Wasifu Wangu",
+    "description": "Sasisha maelezo yako ya kibinafsi na picha ya wasifu."
+  },
+  "SettingsPage": {
+    "title": "Mipangilio ya Msimamizi",
+    "description": "Dhibiti mipangilio na usanidi wa programu nzima."
+  },
+  "StatisticsPage": {
+    "title": "Takwimu za Uhifadhi",
+    "description": "Muhtasari wa shughuli za uhifadhi katika siku 7 zilizopita."
+  },
+  "UsersPage": {
+    "title": "Usimamizi wa Watumiaji",
+    "description": "Tazama na udhibiti watumiaji wote waliosajiliwa."
+  },
+  "WalletPage": {
+    "adminTitle": "Mkoba wangu",
+    "userTitle": "Mkoba wangu",
+    "adminDescription": "Muhtasari wa mapato yako na shughuli za kifedha.",
+    "userDescription": "Muhtasari wa matumizi yako na historia ya kuhifadhi nafasi.",
+    "totalEarnings": "Jumla ya Mapato",
+    "totalSpending": "Jumla ya Matumizi",
+    "earningsChartTitle": "Mapato ya Kila Siku",
+    "spendingChartTitle": "Matumizi ya Kila Siku",
+    "earningsChartDescription": "Muhtasari wa mapato kutoka kwa uhifadhi uliothibitishwa katika siku 7 zilizopita.",
+    "spendingChartDescription": "Muhtasari wa matumizi kwenye uhifadhi katika siku 7 zilizopita.",
+    "earningsLabel": "Mapato ($)",
+    "spendingLabel": "Matumizi ($)"
+  },
+  "MyBookingPage": {
+    "title": "Tafuta Uhifadhi Wangu",
+    "description": "Weka maelezo uliyotumia kuhifadhi ili kupata nafasi yako.",
+    "nameLabel": "Jina kamili",
+    "phoneLabel": "Nambari ya simu"
+  }
+}

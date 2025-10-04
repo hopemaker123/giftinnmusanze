@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Ahabanza",
+    "contact": "Twandikire",
+    "login": "Injira nka admin",
+    "register": "Iyandikishe",
+    "dashboard": "Kuri dashboard",
+    "findMyBooking": "Shaka reservation yanjye"
+  },
+  "SiteFooter": {
+    "description": "Inzu yawe itunganye kure y'inzu. Vumbura kandi ubike ibihe byihariye byo kuruhuka kwawe gutaha.",
+    "quickLinks": "Inzira z'ibusamo",
+    "legal": "Amategeko",
+    "privacyPolicy": "Politiki y'ibanga",
+    "termsOfService": "Amabwiriza y'ikoreshwa",
+    "connectWithUs": "Tuvugishe",
+    "copyright": "© {{year}} Gift Inn. Uburenganzira bwose burasigasirwe."
+  },
+  "DashboardNav": {
+    "dashboard": "Dashboard",
+    "houses": "Amazu y'abashyitsi",
+    "bookings": "Reservations",
+    "users": "Abakoresha",
+    "statistics": "Imibare",
+    "messages": "Ubutumwa",
+    "notifications": "Imenyesha",
+    "profile": "Porofayili",
+    "settings": "Igenamiterere"
+  },
+  "UserButton": {
+    "myAccount": "Konti yanjye",
+    "profile": "Porofayili",
+    "adminSettings": "Igenamiterere rya Admin",
+    "logout": "Sohoka"
+  },
+  "BookingsPage": {
+    "adminTitle": "Reservations zose",
+    "userTitle": "Reservations zanjye",
+    "adminDescription": "Reba kandi ucunge reservations zose.",
+    "userDescription": "Subiramo ibihe byawe byashize n'ibizaza."
+  },
+  "HousesPage": {
+    "title": "Gucunga Amazu y'abashyitsi",
+    "description": "Ongeraho, hindura, kandi ucunge amazu yawe y'abashyitsi."
+  },
+  "MessagesPage": {
+    "title": "Ubutumwa bwo kuntandikira",
+    "description": "Reba kandi ucunge ubutumwa bwoherejwe biciye mu fomu yo kuntandikira."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Ohereza imenyesha",
+    "sendDescription": "Tanga ubutumwa kuri dashboards z'abakoresha bose.",
+    "recentTitle": "Imenyesha ziheruka",
+    "recentDescription": "Urutonde rw'ubutumwa 5 buheruka koherezwa."
+  },
+  "ProfilePage": {
+    "title": "Porofayili yanjye",
+    "description": "Vugurura amakuru yawe bwite n'ifoto ya porofayili."
+  },
+  "SettingsPage": {
+    "title": "Igenamiterere rya Admin",
+    "description": "Cunga igenamiterere n'imihindagurikire bya porogaramu yose."
+  },
+  "StatisticsPage": {
+    "title": "Imibare y'ubukode",
+    "description": "Incuro y'ibikorwa by'ubukode mu minsi 7 ishize."
+  },
+  "UsersPage": {
+    "title": "Gucunga Abakoresha",
+    "description": "Reba kandi ucunge abakoresha bose banditse."
+  },
+  "WalletPage": {
+    "adminTitle": "Agakapu kanjye",
+    "userTitle": "Agakapu kanjye",
+    "adminDescription": "Incamake y'inyungu zawe n'ibikorwa by'imari.",
+    "userDescription": "Incamake y'amafaranga wakoresheje n'amateka y'amarezervasiyo yawe.",
+    "totalEarnings": "Inyungu zose",
+    "totalSpending": "Amafaranga yakoreshejwe yose",
+    "earningsChartTitle": "Inyungu za buri munsi",
+    "spendingChartTitle": "Amafaranga yakoreshejwe buri munsi",
+    "earningsChartDescription": "Incamake y'inyungu zivuye mu mabuking yemejwe mu minsi 7 ishize.",
+    "spendingChartDescription": "Incamake y'amafaranga yakoreshejwe ku mabuking mu minsi 7 ishize.",
+    "earningsLabel": "Inyungu ($)",
+    "spendingLabel": "Amafaranga ($)"
+  },
+  "MyBookingPage": {
+    "title": "Shaka reservation yanjye",
+    "description": "Andika amakuru wakoresheje ukora reservation kugira ngo uyibone.",
+    "nameLabel": "Izina ryuzuye",
+    "phoneLabel": "Nimero ya terefone"
+  }
+}

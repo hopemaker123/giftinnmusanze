@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Home",
+    "contact": "Contatti",
+    "login": "Accesso amministratore",
+    "register": "Registrati",
+    "dashboard": "Dashboard",
+    "findMyBooking": "Trova la mia prenotazione"
+  },
+  "SiteFooter": {
+    "description": "La tua casa perfetta lontano da casa. Scopri e prenota soggiorni unici per la tua prossima vacanza.",
+    "quickLinks": "Link rapidi",
+    "legal": "Legale",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfService": "Termini di servizio",
+    "connectWithUs": "Connettiti con noi",
+    "copyright": "© {{year}} Gift Inn. Tutti i diritti riservati."
+  },
+  "DashboardNav": {
+    "dashboard": "Dashboard",
+    "houses": "Pensioni",
+    "bookings": "Prenotazioni",
+    "users": "Utenti",
+    "statistics": "Statistiche",
+    "messages": "Messaggi",
+    "notifications": "Notifiche",
+    "profile": "Profilo",
+    "settings": "Impostazioni"
+  },
+  "UserButton": {
+    "myAccount": "Il mio account",
+    "profile": "Profilo",
+    "adminSettings": "Impostazioni amministratore",
+    "logout": "Esci"
+  },
+  "BookingsPage": {
+    "adminTitle": "Tutte le prenotazioni",
+    "userTitle": "Le mie prenotazioni",
+    "adminDescription": "Visualizza e gestisci tutte le prenotazioni.",
+    "userDescription": "Rivedi i tuoi soggiorni passati e futuri."
+  },
+  "HousesPage": {
+    "title": "Gestione delle pensioni",
+    "description": "Aggiungi, modifica e gestisci le tue pensioni."
+  },
+  "MessagesPage": {
+    "title": "Messaggi di contatto",
+    "description": "Visualizza e gestisci i messaggi inviati dal modulo di contatto."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Invia notifica",
+    "sendDescription": "Trasmetti un messaggio alle dashboard di tutti gli utenti.",
+    "recentTitle": "Notifiche recenti",
+    "recentDescription": "Un registro degli ultimi 5 messaggi inviati."
+  },
+  "ProfilePage": {
+    "title": "Il mio profilo",
+    "description": "Aggiorna le tue informazioni personali e la foto del profilo."
+  },
+  "SettingsPage": {
+    "title": "Impostazioni amministratore",
+    "description": "Gestisci le impostazioni e le configurazioni a livello di applicazione."
+  },
+  "StatisticsPage": {
+    "title": "Statistiche prenotazioni",
+    "description": "Una panoramica dell'attività di prenotazione negli ultimi 7 giorni."
+  },
+  "UsersPage": {
+    "title": "Gestione utenti",
+    "description": "Visualizza e gestisci tutti gli utenti registrati."
+  },
+  "WalletPage": {
+    "adminTitle": "Il mio portafoglio",
+    "userTitle": "Il mio portafoglio",
+    "adminDescription": "Una panoramica dei tuoi guadagni e delle tue attività finanziarie.",
+    "userDescription": "Una panoramica delle tue spese e della cronologia delle prenotazioni.",
+    "totalEarnings": "Guadagni totali",
+    "totalSpending": "Spesa totale",
+    "earningsChartTitle": "Guadagni giornalieri",
+    "spendingChartTitle": "Spesa giornaliera",
+    "earningsChartDescription": "Un riepilogo dei guadagni derivanti da prenotazioni confermate negli ultimi 7 giorni.",
+    "spendingChartDescription": "Un riepilogo delle spese per le prenotazioni negli ultimi 7 giorni.",
+    "earningsLabel": "Guadagni ($)",
+    "spendingLabel": "Spesa ($)"
+  },
+  "MyBookingPage": {
+    "title": "Trova la mia prenotazione",
+    "description": "Inserisci i dati che hai usato per prenotare per trovare la tua prenotazione.",
+    "nameLabel": "Nome e cognome",
+    "phoneLabel": "Numero di telefono"
+  }
+}

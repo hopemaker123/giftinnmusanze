@@ -1,0 +1,93 @@
+
+{
+  "SiteHeader": {
+    "home": "Accueil",
+    "contact": "Contact",
+    "login": "Connexion administrateur",
+    "register": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "findMyBooking": "Trouver ma réservation"
+  },
+  "SiteFooter": {
+    "description": "Votre maison parfaite loin de chez vous. Découvrez et réservez des séjours uniques pour votre prochaine escapade.",
+    "quickLinks": "Liens rapides",
+    "legal": "Légal",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d'utilisation",
+    "connectWithUs": "Connectez-vous avec nous",
+    "copyright": "© {{year}} Gift Inn. Tous droits réservés."
+  },
+  "DashboardNav": {
+    "dashboard": "Tableau de bord",
+    "houses": "Maisons d'hôtes",
+    "bookings": "Réservations",
+    "users": "Utilisateurs",
+    "statistics": "Statistiques",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profil",
+    "settings": "Paramètres"
+  },
+  "UserButton": {
+    "myAccount": "Mon compte",
+    "profile": "Profil",
+    "adminSettings": "Paramètres administrateur",
+    "logout": "Déconnexion"
+  },
+  "BookingsPage": {
+    "adminTitle": "Toutes les réservations",
+    "userTitle": "Mes réservations",
+    "adminDescription": "Voir et gérer toutes les réservations.",
+    "userDescription": "Passez en revue vos séjours passés et à venir."
+  },
+  "HousesPage": {
+    "title": "Gestion des maisons d'hôtes",
+    "description": "Ajoutez, modifiez et gérez vos maisons d'hôtes."
+  },
+  "MessagesPage": {
+    "title": "Messages de contact",
+    "description": "Voir et gérer les messages envoyés depuis le formulaire de contact."
+  },
+  "NotificationsPage": {
+    "sendTitle": "Envoyer une notification",
+    "sendDescription": "Diffuser un message à tous les tableaux de bord des utilisateurs.",
+    "recentTitle": "Notifications récentes",
+    "recentDescription": "Un journal des 5 derniers messages envoyés."
+  },
+  "ProfilePage": {
+    "title": "Mon profil",
+    "description": "Mettez à jour vos informations personnelles et votre photo de profil."
+  },
+  "SettingsPage": {
+    "title": "Paramètres administrateur",
+    "description": "Gérer les paramètres et configurations à l'échelle de l'application."
+  },
+  "StatisticsPage": {
+    "title": "Statistiques de réservation",
+    "description": "Un aperçu de l'activité de réservation des 7 derniers jours."
+  },
+  "UsersPage": {
+    "title": "Gestion des utilisateurs",
+    "description": "Voir et gérer tous les utilisateurs enregistrés."
+  },
+  "WalletPage": {
+    "adminTitle": "Mon portefeuille",
+    "userTitle": "Mon portefeuille",
+    "adminDescription": "Un aperçu de vos revenus et de votre activité financière.",
+    "userDescription": "Un aperçu de vos dépenses et de l'historique de vos réservations.",
+    "totalEarnings": "Gains totaux",
+    "totalSpending": "Dépenses totales",
+    "earningsChartTitle": "Gains quotidiens",
+    "spendingChartTitle": "Dépenses quotidiennes",
+    "earningsChartDescription": "Un résumé des gains des réservations confirmées au cours des 7 derniers jours.",
+    "spendingChartDescription": "Un résumé des dépenses pour les réservations au cours des 7 derniers jours.",
+    "earningsLabel": "Gains ($)",
+    "spendingLabel": "Dépenses ($)"
+  },
+  "MyBookingPage": {
+    "title": "Trouver ma réservation",
+    "description": "Entrez les détails que vous avez utilisés pour réserver afin de trouver votre réservation.",
+    "nameLabel": "Nom complet",
+    "phoneLabel": "Numéro de téléphone"
+  }
+}
